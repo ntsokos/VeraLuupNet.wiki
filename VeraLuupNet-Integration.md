@@ -32,7 +32,7 @@ You can find an implementation of this interface in the Utils\SessionHolder.cs u
 
 ## VeraMessagesCallBack Action 
 Provide a callback in order to receive thorough information on all states of VeraLuupNet.
-If you dont require any user you can just trace this information using the following example:  
+If you do not require any user you can just trace this information using the following example:  
 
 `private void VeraMessagesCallBack(MessageTypeEnum messageType, string message)`  
 `{ `   
