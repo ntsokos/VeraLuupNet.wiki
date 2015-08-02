@@ -10,8 +10,8 @@ Integrate VeraLuupNet to your project using the following steps
 
 `var vera = new VeraMasterClass(new SessionHolder(), this.VeraMessagesCallBack);`
 
-- Obtain the hashed password 
-Vera authentication requires a specific format of the users password. In order to obtain this format call the FrameworkHelpers.GetHashedPassword static method providing both the username and password of your vera account. 
+- Obtain the hashed password   
+Vera authentication requires a specific format of the users password. In order to obtain this call the FrameworkHelpers.GetHashedPassword static method providing both the username and password of your vera account. 
 
 `var hashedPassword = FrameworkHelpers.GetHashedPassword(username, password);`
 
