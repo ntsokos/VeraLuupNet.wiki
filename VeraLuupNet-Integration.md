@@ -37,5 +37,5 @@ If you do not require any user you can just trace this information using the fol
 `private void VeraMessagesCallBack(MessageTypeEnum messageType, string message)`  
 `{ `   
 `    var str = string.Format("{0} - {1}\r\n", messageType, message);`    
-`    Trace.WriteLine("sdaf");  `  
+`    Trace.WriteLine(str);  `  
 `}`    
